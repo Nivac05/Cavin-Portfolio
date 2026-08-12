@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚙️ Cavin Portfolio
+# CAVIN'S PORTFOLIO
 
 ### Personal developer portfolio for Backend, Applied AI & AI Systems Engineering
 
